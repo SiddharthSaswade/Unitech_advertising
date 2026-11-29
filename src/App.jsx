@@ -155,7 +155,7 @@ function Header() {
           <nav className="nav" aria-label="Primary navigation">
             {navItems.map((item) => <a href={`#${item.id}`} key={item.id}>{item.label}</a>)}
           </nav>
-          <a className="header-cta" href="#contact">Start a brief <span aria-hidden="true">&#8599;</span></a>
+          <a className="header-cta" href="#contact">Connect us <span aria-hidden="true">&#8599;</span></a>
           <button
             className="menu-button"
             type="button"
@@ -189,7 +189,7 @@ function Hero() {
         <div className="hero-copy reveal">
           <p className="eyebrow"><span className="rule"></span> Advertising for the businesses people trust</p>
           <h1>For places people <em>choose,</em><br />trust and remember.</h1>
-          <p className="hero-lede">Hotels, jewellers, schools and hospitals. We build brands and campaigns for businesses where reputation is everything.</p>
+          <p className="hero-lede">From hotels and jewellers to schools, hospitals, and many more — we create impactful advertising campaigns that help businesses stand out, connect with their audience, and build recognition.</p>
           <div className="hero-actions">
             <a className="btn-solid" href="#work">See our work <span aria-hidden="true">&#8595;</span></a>
             <a className="btn-text" href="#contact">Tell us your challenge <span aria-hidden="true">&#8594;</span></a>
@@ -216,7 +216,7 @@ function Hero() {
 }
 
 function Marquee() {
-  const items = ['Hospitality', 'Jewellery', 'Education', 'Healthcare'];
+  const items = ['Hotels', 'Jewellery', 'Education', 'Healthcare'];
   const line = items.map((item) => <span key={item}>{item}<i>&#9670;</i></span>);
   return (
     <div className="marquee" aria-hidden="true">
