@@ -182,15 +182,6 @@ function Header() {
   );
 }
 
-function MobileActionBar() {
-  return (
-    <div className="mobile-action-bar">
-      <span>Have a project in mind?</span>
-      <a href="#contact">Let's talk <i aria-hidden="true">&#8599;</i></a>
-    </div>
-  );
-}
-
 function Hero() {
   return (
     <section className="hero" id="top">
@@ -493,7 +484,6 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
-      <MobileActionBar />
     </>
   );
 }
