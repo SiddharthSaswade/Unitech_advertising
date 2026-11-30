@@ -493,6 +493,8 @@ h1, h2, h3, p, figure, blockquote, ol, ul { margin: 0; }
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 1px;
+  overflow: hidden;
+  border-radius: 18px;
   background: var(--line-dark);
   border: 1px solid var(--line-dark);
 }
@@ -862,14 +864,6 @@ h1, h2, h3, p, figure, blockquote, ol, ul { margin: 0; }
   letter-spacing: .14em;
   text-transform: uppercase;
 }
-.footer-qr {
-  width: 64px;
-  height: 64px;
-  flex: none;
-  object-fit: contain;
-  background: #FFFFFF;
-  padding: 4px;
-}
 
 /* subtle scroll-linked depth on dark sections */
 .services, .packages, .contact { position: relative; isolation: isolate; overflow: hidden; }
@@ -925,8 +919,8 @@ h1, h2, h3, p, figure, blockquote, ol, ul { margin: 0; }
   transition: opacity .8s ease, transform .8s cubic-bezier(.2, .7, .2, 1),
               translate .45s cubic-bezier(.2, .7, .2, 1), box-shadow .45s ease, border-color .45s ease;
 }
-.stat:hover, .result-card:hover, .package-card:hover { translate: 0 -5px; transition-delay: 0s; }
-.stat:hover { border-color: rgba(200, 149, 43, .5); }
+.result-card:hover, .package-card:hover { translate: 0 -5px; transition-delay: 0s; }
+.stat:hover { background: rgba(200, 149, 43, .07); }
 .result-card:hover, .package-card:hover {
   border-color: rgba(200, 149, 43, .55);
   box-shadow: 0 22px 44px rgba(69, 16, 16, .14);
@@ -955,8 +949,6 @@ h1, h2, h3, p, figure, blockquote, ol, ul { margin: 0; }
 .term-list li { transition: background .3s ease, padding-left .3s ease; }
 .term-list li:hover { background: rgba(143, 36, 36, .05); padding-left: .55rem; }
 
-.footer-qr { transition: transform .4s ease, box-shadow .4s ease; }
-.footer-qr:hover { transform: scale(1.06); box-shadow: 0 10px 24px rgba(0, 0, 0, .28); }
 
 /* ---------- responsive ---------- */
 

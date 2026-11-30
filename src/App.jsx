@@ -457,13 +457,6 @@ function Footer() {
         </div>
       </div>
       <div className="shell footer-bottom">
-        <img
-          className="footer-qr"
-          src="/assets/unitech-qr.png"
-          alt="QR code to unitechadvertising.com"
-          width="64"
-          height="64"
-        />
         <span>&copy; {new Date().getFullYear()} Unitech Advertising. All rights reserved.</span>
       </div>
     </footer>
