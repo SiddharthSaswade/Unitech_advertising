@@ -36,8 +36,8 @@ const services = [
 ];
 
 const results = [
-  { value: '15.1K', label: 'Followers', context: 'Restaurant brand', meta: 'Instagram growth' },
-  { value: '20K', label: 'Followers', context: 'Hospitality brand', meta: 'Instagram growth' },
+  { value: '50.1K', label: 'Followers', context: 'Restaurant brand', meta: 'Instagram growth' },
+  { value: '46K', label: 'Followers', context: 'Hospitality brand', meta: 'Instagram growth' },
   { value: '3.34M', label: 'Accounts reached', context: 'Client accounts', meta: '30-day snapshot' },
   { value: '67K', label: 'Reel interactions', context: 'Client reels', meta: '30-day snapshot' },
 ];
